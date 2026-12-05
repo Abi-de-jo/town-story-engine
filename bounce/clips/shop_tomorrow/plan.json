@@ -1,0 +1,2094 @@
+{
+ "cast": {
+  "leo": "remy",
+  "big": "leo_adult",
+  "mom": "mom",
+  "grandma": "grandma",
+  "jax": "jax",
+  "keeper": "keeper",
+  "teacher": "teacher",
+  "doc": "doctor"
+ },
+ "beats": [
+  {
+   "text": "In this town, there's a shop where you can skip any day of your life.",
+   "set": "time_shop",
+   "place": {
+    "leo": [
+     8.5,
+     -0.5,
+     90
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket_glow",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      0.8,
+      -1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w9",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ],
+    [
+     "sparkle",
+     "w9",
+     {
+      "over": "leo",
+      "z": 3.2,
+      "n": 8,
+      "area": 2.2
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.0,
+     0.6
+    ],
+    [
+     "time_flash",
+     "w9-0.32",
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": -40,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "keeper",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "One ticket, one flash, and the day is gone.",
+   "set": "time_shop",
+   "place": {
+    "leo": [
+     0.8,
+     -1.6,
+     50
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "do": "hold",
+     "item": "ticket_glow",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w3",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.4
+    ],
+    [
+     "time_flash",
+     "w3-0.32",
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "keeper",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "I bought my first ticket the night before my math exam.",
+   "set": "bedroom",
+   "look": "exam_night",
+   "place": {
+    "leo": [
+     6.0,
+     1.5,
+     -35
+    ]
+   },
+   "props": [
+    {
+     "prop": "homework",
+     "name": "math exam",
+     "on": "desk",
+     "x": 10,
+     "y": 2
+    }
+   ],
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket_glow",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "smug",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "prop:math exam"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "I woke up with an A and no memory of studying.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -3.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "stand",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "yaw": -20,
+     "at": "w2+0.3"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "A+",
+     "over": "leo",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 1.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": -60,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     0,
+     {
+      "color": "#fff6dc",
+      "peak": 1.0
+     }
+    ],
+    [
+     "sparkle",
+     0,
+     {
+      "over": "leo",
+      "z": 3.2,
+      "n": 8,
+      "area": 2.2
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     0,
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "Then I skipped boring school days.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -8.0,
+     0.5,
+     -90
+    ],
+    "teacher": [
+     4.0,
+     -2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      1.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w2",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w2-0.32",
+     0.75
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Then the fight with my best friend.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     55
+    ],
+    "jax": [
+     2.5,
+     0.5,
+     -55
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -2.5,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "xy": [
+      2.5,
+      0.5
+     ],
+     "at": "w3"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w5",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w5-0.32",
+     0.75
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "Then the dentist.",
+   "set": "doctor_office",
+   "place": {
+    "leo": [
+     -1.5,
+     0.0,
+     25
+    ],
+    "doc": [
+     2.2,
+     0.0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "doc",
+     "do": "hold",
+     "item": "toothbrush",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w2",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w2-0.32",
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "doc"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom said, \"Leo, slow down.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.4,
+     1.0,
+     50
+    ],
+    "mom": [
+     2.4,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket_glow",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "The hard days are part of it.\"",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.4,
+     1.0,
+     50
+    ],
+    "mom": [
+     2.4,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "leo",
+     "at": "w1",
+     "until": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "neutral",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 65
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -35
+    }
+   ]
+  },
+  {
+   "text": "I didn't listen.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.4,
+     1.0,
+     50
+    ],
+    "mom": [
+     2.4,
+     1.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -9.0,
+      2.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "The shopkeeper smiled and sold me a whole stack.",
+   "set": "time_shop",
+   "place": {
+    "leo": [
+     0.8,
+     -1.6,
+     50
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "keeper",
+     "do": "give",
+     "to": "leo",
+     "item": "ticket_stack",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "keeper",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -55
+    }
+   ]
+  },
+  {
+   "text": "I skipped a week.",
+   "set": "time_shop",
+   "place": {
+    "leo": [
+     1.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket_stack",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1 WEEK",
+     "over": "leo",
+     "show": "w2",
+     "color": "#fcd34d"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w1",
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w1-0.32",
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "A month.",
+   "set": "time_shop",
+   "place": {
+    "leo": [
+     1.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "ticket_stack",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1 MONTH",
+     "over": "leo",
+     "show": "w0",
+     "color": "#fcd34d"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     0,
+     {
+      "color": "#fff6dc",
+      "peak": 0.95
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     0,
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -35
+    }
+   ]
+  },
+  {
+   "text": "Ten years.",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     1.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+10 YEARS",
+     "over": "big",
+     "show": "w0",
+     "color": "#fcd34d",
+     "size": 1.2,
+     "z": 8.0
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     0,
+     {
+      "color": "#fff6dc",
+      "peak": 1.0
+     }
+    ],
+    [
+     "sparkle",
+     0,
+     {
+      "over": "big",
+      "z": 3.2,
+      "n": 12,
+      "area": 2.2
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     0,
+     0.75
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Every flash, I got taller, richer, busier.",
+   "set": "school_front",
+   "place": {
+    "big": [
+     -6.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "walk",
+     "to": [
+      4.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "hold",
+     "item": "mailbag",
+     "at": "w3",
+     "until": "w5"
+    },
+    {
+     "who": "big",
+     "do": "hold",
+     "item": "phone",
+     "at": "w5"
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "talk",
+     "at": "w6"
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w1",
+     {
+      "color": "#fff6dc",
+      "peak": 0.7
+     }
+    ],
+    [
+     "flash",
+     "w4",
+     {
+      "color": "#fff6dc",
+      "peak": 0.5
+     }
+    ],
+    [
+     "flash",
+     "w6",
+     {
+      "color": "#fff6dc",
+      "peak": 0.5
+     }
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "ground",
+     "az": 45,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "big",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w1-0.32",
+     0.75
+    ],
+    [
+     "time_flash",
+     "w4-0.32",
+     0.5
+    ],
+    [
+     "time_flash",
+     "w6-0.32",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "A big house.",
+   "set": "driveway",
+   "place": {
+    "big": [
+     0.0,
+     4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A giant TV.",
+   "set": "bedroom",
+   "place": {
+    "big": [
+     2.0,
+     1.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "big_tv",
+     "name": "giant tv",
+     "pos": [
+      -1.0,
+      -8.0,
+      0.0
+     ]
+    },
+    {
+     "prop": "money_pile",
+     "name": "money",
+     "pos": [
+      -5.0,
+      2.5,
+      0.0
+     ],
+     "yaw": 20
+    },
+    {
+     "prop": "money_pile",
+     "name": "cash pile",
+     "pos": [
+      5.5,
+      -1.0,
+      0.0
+     ],
+     "yaw": -30
+    },
+    {
+     "prop": "money_pile",
+     "name": "cash",
+     "pos": [
+      3.5,
+      4.0,
+      0.0
+     ],
+     "yaw": 60
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "hold",
+     "item": "remote",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "big",
+      "prop:giant tv"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Money everywhere.",
+   "set": "bedroom",
+   "place": {
+    "big": [
+     0.0,
+     1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "big_tv",
+     "name": "giant tv",
+     "pos": [
+      -1.0,
+      -8.0,
+      0.0
+     ]
+    },
+    {
+     "prop": "money_pile",
+     "name": "money",
+     "pos": [
+      -5.0,
+      2.5,
+      0.0
+     ],
+     "yaw": 20
+    },
+    {
+     "prop": "money_pile",
+     "name": "cash pile",
+     "pos": [
+      5.5,
+      -1.0,
+      0.0
+     ],
+     "yaw": -30
+    },
+    {
+     "prop": "money_pile",
+     "name": "cash",
+     "pos": [
+      3.5,
+      4.0,
+      0.0
+     ],
+     "yaw": 60
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "jump",
+     "height": 2.5,
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w1",
+     {
+      "over": "big",
+      "z": 3.2,
+      "n": 10,
+      "area": 2.2
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "big",
+      "prop:money"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "I skipped every hard day to get there.",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     0.8,
+     -1.6,
+     -15
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "do": "hold",
+     "item": "ticket_stack",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "fx": [
+    [
+     "flash",
+     "w2",
+     {
+      "color": "#fff6dc",
+      "peak": 0.8
+     }
+    ],
+    [
+     "flash",
+     "w6",
+     {
+      "color": "#fff6dc",
+      "peak": 0.6
+     }
+    ]
+   ],
+   "sfx": [
+    [
+     "time_flash",
+     "w2-0.32",
+     0.75
+    ],
+    [
+     "time_flash",
+     "w6-0.32",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "keeper",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Finally, I was living my dream life.",
+   "set": "driveway",
+   "place": {
+    "big": [
+     0.0,
+     4.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_pile",
+     "name": "money",
+     "pos": [
+      3.5,
+      5.5,
+      0.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "fx": [
+    [
+     "sparkle",
+     "w3",
+     {
+      "over": "big",
+      "z": 3.2,
+      "n": 8,
+      "area": 2.2
+     }
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "ground",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "I ran home to show Mom.",
+   "set": "driveway",
+   "place": {
+    "big": [
+     -9.0,
+     4.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "run",
+     "to": [
+      2.0,
+      3.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "wide",
+     "height": "chest",
+     "az": 50,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "But her rocking chair was empty.",
+   "set": "bedroom",
+   "look": "somber",
+   "place": {
+    "big": [
+     3.0,
+     3.0,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      -2.5,
+      -3.5,
+      0.0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo shelf",
+     "on": "desk",
+     "x": 10.2,
+     "y": 1.0
+    },
+    {
+     "prop": "flowers",
+     "name": "flowers",
+     "on": "desk",
+     "x": 10.2,
+     "y": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": {
+      "x": -2.5,
+      "y": -3.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Her photo sat on the shelf, next to flowers.",
+   "set": "bedroom",
+   "look": "somber",
+   "place": {
+    "big": [
+     6.5,
+     3.0,
+     -60
+    ]
+   },
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      -2.5,
+      -3.5,
+      0.0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo shelf",
+     "on": "desk",
+     "x": 10.2,
+     "y": 1.0
+    },
+    {
+     "prop": "flowers",
+     "name": "flowers",
+     "on": "desk",
+     "x": 10.2,
+     "y": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "big",
+      "prop:flowers"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "big",
+      "prop:flowers"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "not_shown": {
+    "sat": "the photo sat on the shelf, nobody sits"
+   }
+  },
+  {
+   "text": "Grandma said, \"She asked for you every day.\"",
+   "set": "bedroom",
+   "look": "somber",
+   "place": {
+    "big": [
+     3.5,
+     2.0,
+     -40
+    ],
+    "grandma": [
+     -1.0,
+     1.0,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      -2.5,
+      -3.5,
+      0.0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo shelf",
+     "on": "desk",
+     "x": 10.2,
+     "y": 1.0
+    },
+    {
+     "prop": "flowers",
+     "name": "flowers",
+     "on": "desk",
+     "x": 10.2,
+     "y": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "talk",
+     "at": "w2"
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "teary",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "I skipped her last days.",
+   "set": "bedroom",
+   "look": "somber",
+   "place": {
+    "big": [
+     3.5,
+     2.0,
+     -20
+    ],
+    "grandma": [
+     -1.0,
+     1.0,
+     40
+    ]
+   },
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      -2.5,
+      -3.5,
+      0.0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo shelf",
+     "on": "desk",
+     "x": 10.2,
+     "y": 1.0
+    },
+    {
+     "prop": "flowers",
+     "name": "flowers",
+     "on": "desk",
+     "x": 10.2,
+     "y": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "cry",
+     "at": "w2",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I skipped her goodbye.",
+   "set": "bedroom",
+   "look": "somber",
+   "place": {
+    "big": [
+     -0.5,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "rocking chair",
+     "pos": [
+      -2.5,
+      -3.5,
+      0.0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "shelf_photo",
+     "name": "photo shelf",
+     "on": "desk",
+     "x": 10.2,
+     "y": 1.0
+    },
+    {
+     "prop": "flowers",
+     "name": "flowers",
+     "on": "desk",
+     "x": 10.2,
+     "y": 3.6
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "big",
+      "prop:rocking chair"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "I ran back to the shop with my whole fortune.",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     8.5,
+     -0.5,
+     90
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_pile",
+     "name": "fortune",
+     "pos": [
+      3.6,
+      -0.2,
+      0.0
+     ],
+     "yaw": 10,
+     "show": "w7"
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "until": "w7"
+    },
+    {
+     "who": "big",
+     "do": "run",
+     "to": [
+      0.8,
+      -1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "big",
+      "prop:fortune"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -40
+    }
+   ]
+  },
+  {
+   "text": "\"Sell me one yesterday,\" I begged.",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     0.8,
+     -1.6,
+     50
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_pile",
+     "name": "fortune",
+     "pos": [
+      3.6,
+      -0.2,
+      0.0
+     ],
+     "yaw": 10
+    }
+   ],
+   "do": [
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "sob",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "The shopkeeper shook his head.",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     0.8,
+     -1.6,
+     50
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_pile",
+     "name": "fortune",
+     "pos": [
+      3.6,
+      -0.2,
+      0.0
+     ],
+     "yaw": 10
+    }
+   ],
+   "do": [
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "do": "look",
+     "turn": 30,
+     "at": "w2"
+    },
+    {
+     "who": "keeper",
+     "do": "look",
+     "turn": -30,
+     "at": "w3"
+    },
+    {
+     "who": "keeper",
+     "do": "look",
+     "turn": 25,
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "keeper",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "\"I only sell tomorrows.\"",
+   "set": "time_shop",
+   "place": {
+    "big": [
+     0.8,
+     -1.6,
+     50
+    ],
+    "keeper": [
+     -4.4,
+     -3.4,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "money_pile",
+     "name": "fortune",
+     "pos": [
+      3.6,
+      -0.2,
+      0.0
+     ],
+     "yaw": 10
+    }
+   ],
+   "do": [
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "do": "face",
+     "face": "neutral",
+     "at": "w3"
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "keeper",
+      "big"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 45.0,
+     "move": "push"
+    }
+   ]
+  }
+ ]
+}

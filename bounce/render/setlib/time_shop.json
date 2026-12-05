@@ -1,0 +1,9 @@
+{
+  "use": "shop, store, the shop that sells tomorrow, shopkeeper, counter, buying tickets, clocks, skip a day",
+  "look": "shop",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-8, -3, 8, 6],
+  "lanes": [],
+  "spots": [[-10, 4, 140], [10, 5, 200]]
+}
